@@ -23,6 +23,7 @@ Mark items `[x]` when complete and move them to Done.
 
 ## Done
 
+- [x] [manual:2026-12-23] **Run CI jobs only when relevant files change.** No change needed: CI here is short lint or validation, so a detection job would cost as much as it skips.
 - [x] Add Holly High School under the OCC branch in the course mindmap, showing dual enrollment and zero direct UM-Flint transfer credits [manual:2026-04-27]
 - [x] Add a syllabus-based course description to `CSC580-Advanced_Software_Engineering/README.md` [manual:2026-04-24]
 
